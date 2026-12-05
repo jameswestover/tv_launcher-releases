@@ -4,6 +4,10 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.17.8 · 2026-12-05
+- **Fire TV sets: no screensaver or sleep while on an input.** Watching an HDMI input (a games
+  console, say) no longer counts as the TV sitting idle.
+
 ## v0.17.7 · 2026-12-05
 - **Fire TV sets: an Inputs button.** Home has a new Inputs button at the top right, next to the
   clock. It lists the TV's HDMI inputs; choose one to watch it, and press Back to come back.
