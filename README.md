@@ -4,6 +4,10 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.17.7 · 2026-12-05
+- **Fire TV sets: an Inputs button.** Home has a new Inputs button at the top right, next to the
+  clock. It lists the TV's HDMI inputs; choose one to watch it, and press Back to come back.
+
 ## v0.17.6 · 2026-11-27
 - **Fire TVs: Westy tries again to turn off Amazon's extras itself.** v0.17.5 gave up on this
   before it was proven impossible. It's back, it no longer covers the TV's "Allow USB
