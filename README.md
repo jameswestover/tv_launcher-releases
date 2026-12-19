@@ -4,6 +4,15 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.18.0 · 2026-12-19
+- **Local network hardening.** The box's answer server and Live TV's setup page now check the
+  `Host` header to block DNS-rebinding requests from outside the home network.
+- **Snappier launcher and smoother screensaver.** Home remembers which app was focused when you
+  come back from Settings, background accessibility work is throttled and cleaned up cleanly,
+  and screensaver artwork loading and voice replies are lighter and more reliable.
+- **Live TV v2.** Faster lineup loading and parsing, smoother playback recovery, safer setup page
+  handling, and smaller minified APKs for both Westy and Live TV.
+
 ## v0.17.8 · 2026-12-05
 - **Fire TV sets: no screensaver or sleep while on an input.** Watching an HDMI input (a games
   console, say) no longer counts as the TV sitting idle.

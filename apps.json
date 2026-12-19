@@ -12,7 +12,7 @@
     "name": "Live TV",
     "description": "Antenna, playlist and stream channels, set up from your phone or computer.",
     "file": "westy-livetv",
-    "versionCode": 1
+    "versionCode": 2
   },
   {
     "package": "com.jameswestover.westy.cast",
