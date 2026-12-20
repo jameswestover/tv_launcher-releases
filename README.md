@@ -4,6 +4,29 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.20.0 · 2026-12-19
+- **Way faster on Fire TV.** Stopped Westy's accessibility service from subscribing to
+  system-wide `TYPE_WINDOW_CONTENT_CHANGED` events on Fire TV, moved Home icon decoding to lazy
+  on-demand loading (saving 30–50 MB RAM on startup), and cached the ambient glow background as
+  a single lightweight texture instead of re-shading 4 full-screen gradients every frame. Also
+  updated `firetv-cleanup.sh` to dial Fire TV animation scales down to `0.5×`.
+- **Aspect-correct, razor-sharp app icons.** Prefers true square app icons over wide 16:9 TV
+  banners, renders non-square banners (like Prime Video and Netflix) at their real aspect ratio
+  over their matched backdrop color instead of squishing them horizontally, renders
+  `AdaptiveIconDrawable` layers full-bleed without circle cutouts, and converts Westy, Cast, and
+  Live TV icons to crisp full-bleed adaptive icons.
+- **Fire TV & Launcher reliability fixes.** Fixed Android 11 (Fire TV) self-update confirmation
+  hanging behind Curtain/BAL, reset idle timers when returning from apps, fixed removed-app
+  focus crashes and Hold-OK menu focus/clipping, added Fire TV Wi-Fi signal/band fallback, hid
+  the dead-end Inputs chip on Fire TV Sticks, smoothed HDMI handshakes, upgraded the 4K
+  screensaver to 32-bit color with smooth dual-animator crossfades, and polished empty Home,
+  Connect, Startup, TV Setup, Clock, and voice dial overlays.
+- **Live TV v3 & Cast v6.** Added aspect-ratio preservation (no more stretched 4:3 channels) in
+  both Live TV and Cast; added `STATE_ENDED` recovery, buffering stall watchdog,
+  `BehindLiveWindow` retry, extensionless HLS fallback, non-blocking startup cache, and Fire TV
+  `wlan0`/`eth0` QR IP priority in Live TV; added audio focus and broadcast-based `/cast/stop`
+  (no more flashing Cast open over other apps) in Cast.
+
 ## v0.19.1 · 2026-12-19
 - **Sharper Home screen icons.** Loads each app's highest-resolution (`xxxhdpi` / vector) icon
   at 512×512 with high-quality filtering instead of upscaling low-res TV-density icons.
