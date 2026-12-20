@@ -4,6 +4,11 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.20.2 · 2026-12-19
+- **Fixed Prime Video banner cropping on Fire TV.** Fixed an Android bitmap density-scaling bug
+  that zoomed 16:9 banners (like Fire TV's Prime Video icon) to 2× into the bottom-right corner,
+  and extended banner edge strips seamlessly so gradient backdrops fill the square tile cleanly.
+
 ## v0.20.1 · 2026-12-19
 - **Minimal background footprint.** Releases cached app lists, icons, and background textures
   when Android asks for memory while you're watching a movie (`onTrimMemory`), loads the full
