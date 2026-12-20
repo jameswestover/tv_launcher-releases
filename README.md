@@ -4,6 +4,13 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.19.1 · 2026-12-19
+- **Sharper Home screen icons.** Loads each app's highest-resolution (`xxxhdpi` / vector) icon
+  at 512×512 with high-quality filtering instead of upscaling low-res TV-density icons.
+- **Clean screensaver & sleep times.** Maps Android/Fire TV's "never" timeout sentinel cleanly to
+  **Never** (instead of `35791 min`), adds **Never** to Photos after, and removes non-standard
+  factory timer values (like `14 min`) once you pick a standard time.
+
 ## v0.19.0 · 2026-12-19
 - **Redesigned Settings.** Consolidated 9 scattered menus into 5 clean, icon-labeled sections
   (**Home & Apps**, **Remote & TV**, **Display & Power**, **Network & Account**, and **Updates**)
