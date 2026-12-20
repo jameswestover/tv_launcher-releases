@@ -4,6 +4,13 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.18.1 · 2026-12-19
+- **Multi-TV casting and auto-discovery.** Westy now responds with its name and Cast status on
+  the home network so the cast server can find every TV automatically, and supports stopping
+  Cast on individual TVs independently.
+- **Cast v4: smoother playback and recovery.** Larger Wi-Fi buffers, a buffering stall watchdog
+  that reconnects automatically if the picture freezes, and clean recovery from brief drops.
+
 ## v0.18.0 · 2026-12-19
 - **Local network hardening.** The box's answer server and Live TV's setup page now check the
   `Host` header to block DNS-rebinding requests from outside the home network.
