@@ -4,6 +4,11 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.18.2 · 2026-12-19
+- **Update Westy apps on demand.** Settings › Apps now shows installed Westy apps (like Cast
+  and Live TV) with their current version, an **Update** button whenever a newer build is ready,
+  and a **Check for Westy app updates** button — works on both onn boxes and Fire TVs.
+
 ## v0.18.1 · 2026-12-19
 - **Multi-TV casting and auto-discovery.** Westy now responds with its name and Cast status on
   the home network so the cast server can find every TV automatically, and supports stopping
