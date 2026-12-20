@@ -4,6 +4,13 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.20.1 · 2026-12-19
+- **Minimal background footprint.** Releases cached app lists, icons, and background textures
+  when Android asks for memory while you're watching a movie (`onTrimMemory`), loads the full
+  installed-apps list only while Settings is open, skips redundant Home reloads on resume,
+  eliminates idle worker threads in `AnswerServer` and redundant polling timers on Fire TV and
+  Home's clock, and removes the dead on-TV `FireTvCleanup`/`LocalAdb` client entirely.
+
 ## v0.20.0 · 2026-12-19
 - **Way faster on Fire TV.** Stopped Westy's accessibility service from subscribing to
   system-wide `TYPE_WINDOW_CONTENT_CHANGED` events on Fire TV, moved Home icon decoding to lazy
