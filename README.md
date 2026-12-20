@@ -4,6 +4,16 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.19.0 · 2026-12-19
+- **Redesigned Settings.** Consolidated 9 scattered menus into 5 clean, icon-labeled sections
+  (**Home & Apps**, **Remote & TV**, **Display & Power**, **Network & Account**, and **Updates**)
+  with consistent translucent cards and a live version + IP address footer.
+- **Show on Home first.** Toggling Home apps is now right at the top of Home & Apps instead of
+  buried below extra buttons.
+- **Unified Update Hub.** Check and install updates for Westy, Cast, Live TV, and your TV system
+  (Fire TV / Google TV) in one place, with an **Update ready** badge in the sidebar whenever any
+  Westy app has a newer build.
+
 ## v0.18.2 · 2026-12-19
 - **Update Westy apps on demand.** Settings › Apps now shows installed Westy apps (like Cast
   and Live TV) with their current version, an **Update** button whenever a newer build is ready,
