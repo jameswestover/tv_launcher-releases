@@ -4,6 +4,12 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.21.1 · 2026-12-30
+- **Live stream-driven timestamp & Back to dismiss.** The doorbell picture-in-picture badge now
+  displays a timestamp driven by real incoming decoded video frames (`LIVE · Front Door · h:mm:ss`
+  with a green dot — it freezes and flags `STALLED` if frames ever stop arriving), and pressing
+  Back on the remote dismisses the popup early without leaving your show.
+
 ## v0.21.0 · 2026-12-30
 - **Live doorbell picture-in-picture.** When someone rings the front doorbell while the TV is on,
   a small muted live video of the front door floats in the lower-right corner for 20 seconds
