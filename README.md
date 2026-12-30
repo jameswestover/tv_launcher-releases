@@ -4,6 +4,11 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.21.0 · 2026-12-30
+- **Live doorbell picture-in-picture.** When someone rings the front doorbell while the TV is on,
+  a small muted live video of the front door floats in the lower-right corner for 20 seconds
+  without pausing or interrupting what you're watching.
+
 ## v0.20.2 · 2026-12-19
 - **Fixed Prime Video banner cropping on Fire TV.** Fixed an Android bitmap density-scaling bug
   that zoomed 16:9 banners (like Fire TV's Prime Video icon) to 2× into the bottom-right corner,
