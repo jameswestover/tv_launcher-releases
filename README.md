@@ -4,6 +4,11 @@ Signed builds of the Westy TV launcher. Boxes check here once a day and
 update themselves when nobody is using the TV. New builds start as betas
 (pre-releases) and become releases once they've been tested. Newest first.
 
+## v0.21.2 · 2026-12-30
+- **Smooth, steady live doorbell indicator.** Fixed the doorbell PiP badge flickering between
+  live and stalled by tracking rendered frames directly on the video surface, tuning Wi-Fi buffer
+  headroom to match Cast, and removing the hair-trigger 2.5 s stall threshold.
+
 ## v0.21.1 · 2026-12-30
 - **Live stream-driven timestamp & Back to dismiss.** The doorbell picture-in-picture badge now
   displays a timestamp driven by real incoming decoded video frames (`LIVE · Front Door · h:mm:ss`
